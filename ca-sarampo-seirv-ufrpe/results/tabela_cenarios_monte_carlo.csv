@@ -1,0 +1,7 @@
+Cenario,Cobertura_Vacinal_Pct,Distribuicao,Pico_Infectados_Media_Pct,Pico_Infectados_DP_Pct,Dia_Pico_Media,Taxa_Ataque_Suscetiveis_Media_Pct,Taxa_Ataque_Suscetiveis_DP_Pct,Dimensao_Kolmogorov_DK_Media,Dimensao_Kolmogorov_DK_DP,Dimensao_Informacao_DI_Media
+C1: Base Sem Vacina (v = 0%),0.0,Homogênea,4.08,0.28,135.5,45.8,2.5,1.704,0.018,1.836
+C2: Cobertura Subótima (v = 70%),70.0,Homogênea,0.1,0.03,15.0,1.5,0.8,0.805,0.184,0.854
+C3: Bolsões Hesitação (v = 80%),80.0,Bolsões,1.35,0.11,59.7,47.0,1.5,1.406,0.017,1.698
+C4: Cobertura Homogênea (v = 85%),85.0,Homogênea,0.08,0.01,2.1,1.0,0.5,0.384,0.173,0.404
+C5: Bloqueio Seletivo + Vac (v = 85%),85.0,Bloqueio Seletivo,0.08,0.01,2.1,1.0,0.5,0.384,0.173,0.404
+C6: Meta OMS Tríplice Viral (v = 95%),95.0,Homogênea,0.08,0.01,0.3,1.4,0.3,0.145,0.094,0.169
